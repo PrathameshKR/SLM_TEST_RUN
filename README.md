@@ -360,8 +360,8 @@ These points are documented to make the experiment reproducible and to distingui
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <repository-name>
+git clone https://github.com/PrathameshKR/SLM_TEST_RUN.git
+cd SLM_TEST_RUN
 ```
 
 ### 2. Install Dependencies
